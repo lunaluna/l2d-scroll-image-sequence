@@ -114,7 +114,7 @@ jobs:
     needs: [ verify-pot-version, tests, build-check ]
     # 共有の reusable workflow. メインファイルの Version: と readme.txt の Stable tag: がタグと一致するかを確かめ、
     # bin/build-zip.sh で ZIP を作り、readme.txt の Changelog の該当の版を説明文にして Release を作る.
-    uses: lunaluna/l2d-wp-github-update-lib/.github/workflows/plugin-release.yml@1.3.1
+    uses: lunaluna/l2d-wp-github-update-lib/.github/workflows/plugin-release.yml@1.4.3
     with:
       slug: l2d-scroll-image-sequence
       version_files: |
